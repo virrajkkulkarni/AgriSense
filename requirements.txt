@@ -1,0 +1,22 @@
+# AgriSense - Smart Crop Yield & Profit Prediction System
+# Python Dependencies
+
+# Core Data Science Libraries
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Machine Learning
+scikit-learn>=1.3.0
+
+# Model Serialization
+joblib>=1.3.0
+
+# Web Application Framework
+streamlit>=1.28.0
+
+# Data Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Additional Utilities
+pillow>=10.0.0
