@@ -286,8 +286,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 For questions or suggestions, please reach out:
 
-- **Project Link**: [https://github.com/yourusername/agrisense](https://github.com/yourusername/agrisense)
-- **Email**: your.email@example.com
+- **Project Link**: [https://github.com/yourusername/agrisense](https://github.com/virrajkkulkarni/agrisense)
+- **Email**: viraj.kulkarni016@nmims.in
 
 ---
 
